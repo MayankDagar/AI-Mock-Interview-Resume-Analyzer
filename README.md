@@ -1,4 +1,4 @@
-# 🤖 AI Mock Interview & Resume Analyzer
+<img width="1920" height="1087" alt="Screenshot 2026-06-17 at 10 11 13 AM" src="https://github.com/user-attachments/assets/f4f1c1ec-9696-429c-a4d9-da1f513ab149" /># 🤖 AI Mock Interview & Resume Analyzer
 
 <div align="center">
 
@@ -487,6 +487,7 @@ Add screenshots here.
 
 ```
 Home Page
+<img width="1919" height="1084" alt="Screenshot 2026-06-17 at 10 11 41 AM" src="https://github.com/user-attachments/assets/a34c5218-44e5-4bb5-940a-bb5ad9e20faf" />
 
 Login Page
 
