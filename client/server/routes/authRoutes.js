@@ -1,6 +1,5 @@
 const express = require('express')
 const router = express.Router()
-const { registerUser, loginUser, getMe, updateProfile } = require('../controllers/authController')
 const protect = require('../middleware/authMiddleware')
 const passport = require('../config/passport')
 const jwt = require('jsonwebtoken')

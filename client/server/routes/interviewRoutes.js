@@ -5,9 +5,9 @@ const {
   generateQuestions,
   submitAnswer,
   completeInterview,
-  getInterviews
+  getInterviews,
+  clearInterviews
 } = require('../controllers/interviewController')
-const { generateQuestions, submitAnswer, completeInterview, getInterviews, clearInterviews } = require('../controllers/interviewController')
 
 router.delete('/clear', protect, clearInterviews)
 router.post('/generate', protect, generateQuestions)
