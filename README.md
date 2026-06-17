@@ -1,4 +1,4 @@
-# 🤖 AI Mock Interview & Resume Analyzer
+<img width="1920" height="1085" alt="Screenshot 2026-06-17 at 10 17 57 AM" src="https://github.com/user-attachments/assets/b6cc660b-7460-4644-ad03-8d08bbcf969f" /><img width="1920" height="1087" alt="Screenshot 2026-06-17 at 10 11 13 AM" src="https://github.com/user-attachments/assets/f4f1c1ec-9696-429c-a4d9-da1f513ab149" /># 🤖 AI Mock Interview & Resume Analyzer
 
 <div align="center">
 
@@ -487,16 +487,20 @@ Add screenshots here.
 
 ```
 Home Page
+<img width="1919" height="1084" alt="Screenshot 2026-06-17 at 10 11 41 AM" src="https://github.com/user-attachments/assets/a34c5218-44e5-4bb5-940a-bb5ad9e20faf" />
 
 Login Page
-
-Dashboard
+<img width="1920" height="1085" alt="Screenshot 2026-06-17 at 10 18 27 AM" src="https://github.com/user-attachments/assets/c4d08f46-5c99-493c-b61e-0849fadec3be" />
 
 Resume Analysis
+<img width="3840" height="2172" alt="image" src="https://github.com/user-attachments/assets/ce3f11dd-30cd-4c23-8dde-a385b52aa185" />
 
 Interview Session
+<img width="1920" height="1085" alt="Screenshot 2026-06-17 at 10 16 34 AM" src="https://github.com/user-attachments/assets/50169f1c-6e23-4ea0-b2a3-e58118f62f79" />
 
 Final Result
+<img width="1920" height="1085" alt="Screenshot 2026-06-17 at 10 17 05 AM" src="https://github.com/user-attachments/assets/912c5b45-5dd0-4bd3-969d-8abaaa9cbdbc" />!
+
 ```
 
 ---
